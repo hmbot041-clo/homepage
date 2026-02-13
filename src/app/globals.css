@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 30%);
+  color: #101828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+}
+
+.section-gap {
+  @apply py-14 sm:py-20;
+}
